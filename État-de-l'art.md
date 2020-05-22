@@ -38,10 +38,4 @@ Pour ce calcul on considère les variables suivantes :
 
 > RSSI : Puissance du signal en dBm
 
-> N : Facteur d'affaiblissement lié à l'environnement
-
-Dans ce cadre là, en mettant une distance minimal de 2 mètres, nous aurons :
-
-* <img src="https://latex.codecogs.com/gif.latex?\dpi{150}&space;2&space;\approx&space;10^{\frac{1&space;-&space;RSSI}{10*2}}" title="2 \approx 10^{\frac{1 - RSSI}{10*2}}" />
-* <img src="https://latex.codecogs.com/gif.latex?\dpi{150}&space;RSSI&space;\approx&space;-(((\frac{log2}{log10})&space;*&space;20)&space;-&space;1)" title="RSSI \approx -(((\frac{log2}{log10}) * 20) - 1)" />
-* <img src="https://latex.codecogs.com/gif.latex?\dpi{150}&space;RSSI&space;\approx&space;-19" title="RSSI \approx -19" />
+> N : Facteur d'affaiblissement lié à l'environnement ( 2 dans un environnement ouvert )
