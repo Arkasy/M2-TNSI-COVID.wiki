@@ -26,4 +26,5 @@ De nombreux facteurs peuvent influer sur la qualité de ce signal comme les murs
 
 Il est tout de même possible d'estimer une portée maximale en fonction de l'environnement comme le propose l'estimateur de portée bluetooth présent sur leur site officiel [disponible ici][https://www.bluetooth.com/learn-about-bluetooth/bluetooth-technology/range/#estimator]
 
+
 ## Calcul théorique de la portée
