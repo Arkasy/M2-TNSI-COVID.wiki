@@ -1,4 +1,4 @@
-# Développement d'Applications Complexes - Master 2 TNSI
+## Introduction
 
 Suite à cet événement sans précédent, et n'étant pas préparé à ça, nous sommes dans l'obligation de réagir rapidement et de proposer des solutions pour alerter ou limiter la transmission du virus SRAS-CoV-2, plus communément appelé **COVIV-19**.
 
