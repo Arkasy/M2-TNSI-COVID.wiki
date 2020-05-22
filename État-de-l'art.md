@@ -28,3 +28,5 @@ Il est tout de même possible d'estimer une portée maximale en fonction de l'en
 
 
 ## Calcul théorique de la portée
+<img src="https://cdn.discordapp.com/attachments/552051298636398602/710461304732909578/unknown.png" title="estimator" />
+
