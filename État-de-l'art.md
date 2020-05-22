@@ -40,7 +40,8 @@ Pour ce calcul on considère les variables suivantes :
 
 > N : Facteur d'affaiblissement lié à l'environnement
 
-Dans le cadre d'un environnement ouvert et un txPower égal à 1, nous pourrons obtenir les résultats suivants :
+Dans ce cadre là, en mettant une distance minimal de 2 mètres, nous aurons :
 
-<img src="https://cdn.discordapp.com/attachments/552051298636398602/710461304732909578/unknown.png" title="estimator" />
-
+<img src="https://latex.codecogs.com/gif.latex?\dpi{150}&space;2&space;\approx&space;10^{\frac{1&space;-&space;RSSI}{10*2}}" title="2 \approx 10^{\frac{1 - RSSI}{10*2}}" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{150}&space;RSSI&space;\approx&space;-(((\frac{log2}{log10})&space;*&space;20)&space;-&space;1)" title="RSSI \approx -(((\frac{log2}{log10}) * 20) - 1)" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{150}&space;RSSI&space;\approx&space;-19" title="RSSI \approx -19" />
