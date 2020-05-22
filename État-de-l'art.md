@@ -41,5 +41,6 @@ Pour ce calcul on considère les variables suivantes :
 > N : Facteur d'affaiblissement lié à l'environnement
 
 Dans le cadre d'un environnement ouvert et un txPower égal à 1, nous pourrons obtenir les résultats suivants :
+
 <img src="https://cdn.discordapp.com/attachments/552051298636398602/710461304732909578/unknown.png" title="estimator" />
 
