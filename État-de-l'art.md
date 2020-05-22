@@ -35,7 +35,9 @@ Selon la norme Bluetooth nous sommes capable de calculer la distance avec la for
 
 Pour ce calcul on considère les variables suivantes :
 > TxPower : Puissance de transmission en dBI
+
 > RSSI : Puissance du signal en dBm
+
 > N : Facteur d'affaiblissement lié à l'environnement
 
 Dans le cadre d'un environnement ouvert et un txPower égal à 1, nous pourrons obtenir les résultats suivants :
