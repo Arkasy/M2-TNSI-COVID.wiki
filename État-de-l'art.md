@@ -30,7 +30,14 @@ Il est tout de même possible d'estimer une portée maximale en fonction de l'en
 ## Calcul théorique de la portée
 
 Selon la norme Bluetooth nous sommes capable de calculer la distance avec la formule suivante :
+
 <img src="https://latex.codecogs.com/gif.latex?\dpi{150}&space;d&space;\approx&space;10^{\frac{txPower&space;-&space;RSSI}{10*N}}" title="d \approx 10^{\frac{txPower - RSSI}{10*N}}" />
 
+Pour ce calcul on considère les variables suivantes :
+> TxPower : Puissance de transmission en dBI
+> RSSI : Puissance du signal en dBm
+> N : Facteur d'affaiblissement lié à l'environnement
+
+Dans le cadre d'un environnement ouvert et un txPower égal à 1, nous pourrons obtenir les résultats suivants :
 <img src="https://cdn.discordapp.com/attachments/552051298636398602/710461304732909578/unknown.png" title="estimator" />
 
