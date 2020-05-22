@@ -39,3 +39,5 @@ Pour ce calcul on considère les variables suivantes :
 > RSSI : Puissance du signal en dBm
 
 > N : Facteur d'affaiblissement lié à l'environnement ( 2 dans un environnement ouvert )
+
+Ces paramètres variant énormément, comme dit précédemment, remet tout de même en cause la fiabilité de l'estimation de distance.
